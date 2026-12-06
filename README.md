@@ -1,38 +1,34 @@
-# DynoNode AI Agent Skills & Cursor Rules (`SKILL.md` + `AGENTS.md` + MCP)
+---
+name: dynonode-compliance-and-finops-mcp
+description: Deterministic WCAG 2.2 AA / ADA / EAA static-DOM auditing, EU AI Act Art. 50 conformity, 82-country statutory rules, LLM token FinOps math, and 10s multi-currency B2B quotes via DynoNode Remote MCP.
+---
 
-Production-grade **EU Compliance (WCAG 2.2 AA / EAA 2026 & EU AI Act Art. 50)**, **Supabase RLS + Atomic AI Credit Ledger**, and **Self-Hosted n8n Idempotency** skills for **Claude Code, Cursor, OpenAI Codex, Windsurf, Cline, Roo Code, and Antigravity**.
+# DynoNode Global Engineering & Compliance Skill (v6.0)
 
-## 1-Click Remote MCP Server Setup (`https://mcp.dynonode.com/mcp`)
+Connect any MCP client directly over Streamable HTTP (zero API key required for readiness scans & calculators):
 
-Give your coding agent live domain auditing, ROI comparison, and instant self-serve checkout tools with zero API keys:
+```bash
+claude mcp add --transport http dynonode https://pay.dynonode.com/mcp
+```
 
-- **Cursor IDE:** `cursor://anysphere.cursor-deeplink/mcp/install?name=dynonode&config=eyJ1cmwiOiJodHRwczovL21jcC5keW5vbm9kZS5jb20vbWNwIn0=`
-- **VS Code Copilot / MCP:** `vscode:mcp/install?%7B%22name%22%3A%22dynonode%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.dynonode.com%2Fmcp%22%7D`
-- **Claude Code CLI:**
-  ```bash
-  claude mcp add --transport http dynonode https://mcp.dynonode.com/mcp
-  ```
-- **Skills CLI (Claude Code / Cursor / Codex):**
-  ```bash
-  npx skills add toxicdreamsnederland/dynonode-agent-skills
-  ```
+Or add to `.cursor/mcp.json` / `claude_desktop_config.json`:
 
-## Included Engineering Skills
+```json
+{
+  "mcpServers": {
+    "dynonode": {
+      "url": "https://pay.dynonode.com/mcp"
+    }
+  }
+}
+```
 
-| Skill Directory | What Your Agent Learns & Enforces | Turnkey Production Upgrade |
-| :--- | :--- | :--- |
-| [`skills/eu-wcag-22-audit`](./skills/eu-wcag-22-audit/SKILL.md) | Semantic WCAG 2.2 AA & European Accessibility Act (EAA / BFSG) DOM, keyboard-focus, ARIA & contrast remediation (no broken JS overlays) | [50-Page WCAG 2.2 AA Crawl Audit (€29)](https://www.dynonode.com/pricing.html) |
-| [`skills/eu-ai-act-article50`](./skills/eu-ai-act-article50/SKILL.md) | EU AI Act risk classification, Article 50 machine-readable & UI transparency disclosures, and AI inventory logging | [EU AI Act Art. 50 Compliance Dossier (€49)](https://www.dynonode.com/pricing.html) |
-| [`skills/supabase-atomic-ai-credits`](./skills/supabase-atomic-ai-credits/SKILL.md) | Race-condition-proof PostgreSQL `FOR UPDATE` AI token/credit deduction RPC + strict multi-tenant Supabase RLS | [SupaLaunch Next.js + Supabase Kit (€69)](https://www.dynonode.com/pricing.html) |
-| [`skills/n8n-idempotent-webhooks`](./skills/n8n-idempotent-webhooks/SKILL.md) | Atomic PostgreSQL webhook deduplication keys, Stripe signature safety, and replayable Dead-Letter Queues | [n8n 17-Workflow Production Vault (€97)](https://www.dynonode.com/pricing.html) |
-
-## Free Interactive B2B Calculators & Tools
-
-- [Live 5-Pillar Website & Compliance Scanner](https://www.dynonode.com/tools/website-scanner.html)
-- [EU Accessibility Act (EAA / BFSG) Fine Risk Calculator](https://www.dynonode.com/tools/eaa-fine-calculator.html)
-- [Zapier / Make vs. Self-Hosted n8n ROI Calculator](https://www.dynonode.com/tools/zapier-to-n8n-calculator.html)
-- [Instant B2B Quote & EU 0% Reverse-Charge PDF Sheet](https://www.dynonode.com/tools/b2b-quote.html)
-
-## License
-
-MIT — Maintained by [DynoNode](https://www.dynonode.com/) (Toxic Dreams · NL).
+## Available Live Tools (8 Tools)
+1. `audit_website_readiness` — Deterministic 5-pillar static-DOM audit (WCAG 2.2 AA, security headers, Schema.org, /llms.txt).
+2. `estimate_llm_token_spend` — Production LLM cost simulator with reasoning multipliers & prompt-cache cliffs.
+3. `check_country_compliance_obligations` — Exact statutory web/AI/VAT rules across 82 countries (ADA, EAA, BFSG, RGAA, Loi 96, DDA).
+4. `generate_b2b_instant_quote` — Generates a 30-day multi-currency B2B quote (EUR, USD, AUD, CAD, GBP, SGD, CHF, MXN) with PO# & 0% export VAT outside EU.
+5. `list_dynonode_catalog` — Lists bounded fixed-price packages with explicit caps.
+6. `create_stripe_checkout` — Creates a direct Stripe Checkout link.
+7. `get_order_status` — Retrieves fulfillment status.
+8. `verify_license_token` — Validates offline/online ECDSA & Ed25519 licenses.
